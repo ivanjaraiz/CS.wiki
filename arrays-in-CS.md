@@ -1,0 +1,1 @@
+Todos los arrays por defecto son 0, y si son de bool, es false. 
