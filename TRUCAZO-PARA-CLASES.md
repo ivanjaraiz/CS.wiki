@@ -19,3 +19,8 @@ OTRO Muy guapo:  CTRL + TAB, si estás en un .cs y quieres irte a otro, o al ant
 
 ***
 con F5 run app, y te los save automático. 
+
+***
+Otro trucazo es: 
+cw tab, esto te escribe el write line y : 
+ctrl + d, te escribe las frases anteriores, es decir, en este caso mas write line. 
