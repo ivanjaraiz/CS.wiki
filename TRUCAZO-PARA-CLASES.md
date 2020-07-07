@@ -24,3 +24,6 @@ con F5 run app, y te los save automático.
 Otro trucazo es: 
 cw tab, esto te escribe el write line y : 
 ctrl + d, te escribe las frases anteriores, es decir, en este caso mas write line. 
+
+***
+ctrl+shift, vas cogiendo lineas de código...
